@@ -1,0 +1,2 @@
+genlayer-test[sim]==0.30.2
+pytest
